@@ -4,7 +4,6 @@ output: html_document
 ---
 
 #
-#
 ##### Set working directory and load packages and data
 ```{r, echo=TRUE, results = "asis", warning = FALSE, message = FALSE, eval=FALSE} 
 setwd("PATH to your working direction")
